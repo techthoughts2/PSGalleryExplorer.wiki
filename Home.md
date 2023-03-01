@@ -1,0 +1,1 @@
+Documentation for PSGalleryExplorer is available at: https://psgalleryexplorer.readthedocs.io
